@@ -3,32 +3,35 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>MF Collection</title>
+<title>MF Collection — Premium Clothing Pakistan</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
-:root{--black:#0a0a0a;--gold:#c9a84c;--white:#fff;--grey:#888;}
+:root{--gold:#c9a84c;--gold2:#e8c96a;--black:#0a0a0a;--white:#fff;--grey:#888;}
 body{background:var(--black);color:var(--white);font-family:Arial,sans-serif;}
-nav{position:fixed;top:0;width:100%;background:rgba(10,10,10,0.9);padding:16px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(201,168,76,0.3);z-index:100;}
-.logo{color:var(--gold);font-size:1.4rem;font-weight:700;text-decoration:none;}
+nav{position:fixed;top:0;width:100%;background:rgba(10,10,10,0.92);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(201,168,76,0.3);z-index:100;}
+.logo{color:var(--gold);font-size:1.3rem;font-weight:700;text-decoration:none;letter-spacing:0.1em;}
 .nav-btn{background:var(--gold);color:#000;padding:8px 18px;font-size:0.75rem;font-weight:700;text-decoration:none;}
-#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 5% 60px;background:radial-gradient(ellipse 70% 60% at 50% 40%,rgba(201,168,76,0.08) 0%,transparent 70%);}
-.hero-label{font-size:0.7rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
-h1{font-size:clamp(3rem,10vw,6rem);font-weight:300;line-height:1;}
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 5% 60px;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background-image:url('https://i.ibb.co/9kf1hDZv/file-00000000ba6c72438422ae1441316807.png');background-size:cover;background-position:center;filter:brightness(0.3);}
+.hero-content{position:relative;z-index:1;max-width:600px;}
+.hero-label{font-size:0.7rem;letter-spacing:0.35em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
+h1{font-size:clamp(2.8rem,9vw,5.5rem);font-weight:300;line-height:1;}
 h1 strong{display:block;color:var(--gold);font-weight:700;}
-.hero-sub{font-size:0.8rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--grey);margin:12px 0 20px;}
-.hero-desc{font-size:0.95rem;color:rgba(255,255,255,0.6);line-height:1.8;max-width:440px;margin:0 auto 36px;}
+.hero-sub{font-size:0.8rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--grey);margin:14px 0 10px;}
+.hero-price{font-size:1rem;color:var(--white);margin-bottom:8px;}
+.hero-price span{color:var(--gold);font-size:1.4rem;font-weight:700;}
+.hero-delivery{font-size:0.8rem;color:rgba(255,255,255,0.6);margin-bottom:30px;}
 .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
-.btn-g{background:var(--gold);color:#000;padding:14px 32px;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;font-weight:700;text-decoration:none;}
-.btn-o{border:1px solid var(--gold);color:var(--gold);padding:14px 32px;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;}
+.btn-g{background:var(--gold);color:#000;padding:14px 32px;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;font-weight:700;text-decoration:none;display:inline-block;}
+.btn-o{border:1px solid var(--gold);color:var(--gold);padding:14px 32px;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;display:inline-block;}
 .marquee{background:var(--gold);padding:12px 0;overflow:hidden;}
 .marquee-inner{display:flex;gap:50px;white-space:nowrap;animation:scroll 16s linear infinite;}
 .marquee-inner span{font-size:0.7rem;letter-spacing:0.3em;text-transform:uppercase;color:#000;font-weight:700;flex-shrink:0;}
 @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section{padding:80px 5%;}
 .label{font-size:0.65rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
-h2{font-size:clamp(1.8rem,5vw,3rem);font-weight:300;}
+h2{font-size:clamp(1.8rem,5vw,3rem);font-weight:300;margin-bottom:8px;}
 h2 strong{color:var(--gold);font-weight:700;}
-.line{width:44px;height:1px;background:var(--gold);margin:20px 0;}
+.line{width:44px;height:1px;background:var(--gold);margin:16px 0 30px;}
 </style>
 </head>
 <body>
@@ -37,121 +40,107 @@ h2 strong{color:var(--gold);font-weight:700;}
 <a href="#contact" class="nav-btn">Order Now</a>
 </nav>
 <section id="hero">
-<div>
+<div class="hero-bg"></div>
+<div class="hero-content">
 <p class="hero-label">✦ Premium Clothing Pakistan ✦</p>
 <h1>Dress with<strong>Distinction</strong></h1>
 <p class="hero-sub">MF Collection — Pakistan</p>
-<p class="hero-desc">Crafted for the modern Pakistani — timeless style meets everyday elegance. Quality fabric, bold cuts, unmatched confidence.</p>
+<p class="hero-price">Sirf <span>PKR 4,000</span> — Har Suit</p>
+<p class="hero-delivery">🚚 Free Delivery + PKR 300 Delivery Charges | All Over Pakistan</p>
 <div class="btns">
-<a href="#collection" class="btn-g">Shop Collection</a>
-<a href="#about" class="btn-o">Our Story</a>
+<a href="#collection" class="btn-g">Shop Now</a>
+<a href="https://wa.me/923264532042" class="btn-o" target="_blank">WhatsApp Order</a>
 </div>
 </div>
 </section>
 <div class="marquee">
 <div class="marquee-inner">
-<span>MF Collection</span><span>✦</span><span>Premium Quality</span><span>✦</span><span>Made in Pakistan</span><span>✦</span><span>Free Delivery</span><span>✦</span><span>Winter Edition 2025</span><span>✦</span>
-<span>MF Collection</span><span>✦</span><span>Premium Quality</span><span>✦</span><span>Made in Pakistan</span><span>✦</span><span>Free Delivery</span><span>✦</span><span>Winter Edition 2025</span><span>✦</span>
-</div>
-                                                                      </div>
-                                                                      <section id="about" style="background:#0d0d0d;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:40px 30px;text-align:center;">
-<p style="font-size:0.65rem;letter-spacing:0.4em;text-transform:uppercase;color:#c9a84c;margin-bottom:16px;">Est. Pakistan</p>
-<h2 style="font-size:2rem;margin-bottom:16px;">Wear the<br/>Confidence</h2>
-<p style="font-size:0.85rem;color:rgba(255,255,255,0.6);line-height:1.8;">MF Collection was born from a simple belief — every Pakistani deserves to look exceptional.</p>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(201,168,76,0.25);margin-top:24px;">
-<div style="background:#111;padding:20px;text-align:center;"><div style="font-size:2rem;color:#c9a84c;font-weight:700;">500+</div><div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:#888;margin-top:6px;">Customers</div></div>
-<div style="background:#111;padding:20px;text-align:center;"><div style="font-size:2rem;color:#c9a84c;font-weight:700;">50+</div><div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:#888;margin-top:6px;">Styles</div></div>
-<div style="background:#111;padding:20px;text-align:center;"><div style="font-size:2rem;color:#c9a84c;font-weight:700;">100%</div><div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:#888;margin-top:6px;">Premium</div></div>
-<div style="background:#111;padding:20px;text-align:center;"><div style="font-size:2rem;color:#c9a84c;font-weight:700;">3-5</div><div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:#888;margin-top:6px;">Days Delivery</div></div>
+<span>MF Collection</span><span>✦</span><span>Premium Quality</span><span>✦</span><span>PKR 4000 Fixed Price</span><span>✦</span><span>Free Delivery Pakistan</span><span>✦</span><span>Gull Ahmed</span><span>✦</span><span>Zellbury</span><span>✦</span><span>Dynasty</span><span>✦</span>
+<span>MF Collection</span><span>✦</span><span>Premium Quality</span><span>✦</span><span>PKR 4000 Fixed Price</span><span>✦</span><span>Free Delivery Pakistan</span><span>✦</span><span>Gull Ahmed</span><span>✦</span><span>Zellbury</span><span>✦</span><span>Dynasty</span><span>✦</span>
 </div>
 </div>
-<div>
-<p class="label">Our Story</p>
-<h2>Style Born from<br/><strong>Pakistan</strong></h2>
+<section id="collection" style="padding:80px 5%;background:#0a0a0a;">
+<p class="label">Latest Arrivals</p>
+<h2>Our <strong>Collection</strong></h2>
 <div class="line"></div>
-<p style="font-size:0.9rem;color:rgba(255,255,255,0.65);line-height:1.9;margin-bottom:16px;">MF Collection is a premium clothing brand rooted in Pakistani culture. From casual everyday wear to refined formal attire, every piece is crafted with precision.</p>
-<p style="font-size:0.9rem;color:rgba(255,255,255,0.65);line-height:1.9;margin-bottom:24px;">We deliver nationwide — Lahore, Karachi, Islamabad, and beyond. Order with confidence, wear with pride.</p>
-<a href="#collection" class="btn-g">View Collection</a>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:10px;">
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);overflow:hidden;">
+<img src="https://i.ibb.co/B2WXy0mV/file-00000000a2d47243a05c24c30f16cc5d.png" style="width:100%;height:320px;object-fit:cover;display:block;"/>
+<div style="padding:20px;">
+<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Men's Fabric</p>
+<p style="font-size:1.1rem;font-weight:600;margin-bottom:6px;">Gull Ahmed Premium</p>
+<p style="color:#888;font-size:0.85rem;margin-bottom:4px;text-decoration:line-through;">Original: RS. 5,200</p>
+<p style="color:#c9a84c;font-size:1.2rem;font-weight:700;margin-bottom:14px;">MF Price: PKR 4,000</p>
+<a href="https://wa.me/923264532042?text=Assalam%20o%20Alaikum!%20Mujhe%20Gull%20Ahmed%20Premium%20Suit%20order%20karna%20hai" target="_blank" style="display:block;background:#c9a84c;color:#000;text-align:center;padding:12px;font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;">Order on WhatsApp</a>
+</div>
+</div>
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);overflow:hidden;">
+<img src="https://i.ibb.co/RkRs5nYC/file-000000001ffc7243860863afb2ddf1e0.png" style="width:100%;height:320px;object-fit:cover;display:block;"/>
+<div style="padding:20px;">
+<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Men's Unstitched</p>
+<p style="font-size:1.1rem;font-weight:600;margin-bottom:6px;">Zellbury Express</p>
+<p style="color:#888;font-size:0.85rem;margin-bottom:4px;text-decoration:line-through;">Original: RS. 8,000</p>
+<p style="color:#c9a84c;font-size:1.2rem;font-weight:700;margin-bottom:14px;">MF Price: PKR 4,000</p>
+<a href="https://wa.me/923264532042?text=Assalam%20o%20Alaikum!%20Mujhe%20Zellbury%20Express%20Suit%20order%20karna%20hai" target="_blank" style="display:block;background:#c9a84c;color:#000;text-align:center;padding:12px;font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;">Order on WhatsApp</a>
+</div>
+</div>
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);overflow:hidden;">
+<img src="https://i.ibb.co/nstqhZHQ/file-00000000c4ec7243a6620f81d6c86846.png" style="width:100%;height:320px;object-fit:cover;display:block;"/>
+<div style="padding:20px;">
+<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Men's Unstitched</p>
+<p style="font-size:1.1rem;font-weight:600;margin-bottom:6px;">Dynasty Men's Suit</p>
+<p style="color:#888;font-size:0.85rem;margin-bottom:4px;text-decoration:line-through;">Original: RS. 5,199</p>
+<p style="color:#c9a84c;font-size:1.2rem;font-weight:700;margin-bottom:14px;">MF Price: PKR 4,000</p>
+<a href="https://wa.me/923264532042?text=Assalam%20o%20Alaikum!%20Mujhe%20Dynasty%20Mens%20Suit%20order%20karna%20hai" target="_blank" style="display:block;background:#c9a84c;color:#000;text-align:center;padding:12px;font-size:0.75rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;">Order on WhatsApp</a>
+</div>
+</div>
 </div>
 </section>
-<section id="collection" style="background:#0a0a0a;">
-<p class="label">Latest Arrivals</p>
-<h2>The <strong>Collection</strong></h2>
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:40px;">
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
-<div style="font-size:3rem;margin-bottom:16px;">👔</div>
-<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Formal</p>
-<p style="font-size:1.1rem;font-weight:600;margin-bottom:8px;">Shalwar Kameez</p>
-<p style="color:#888;font-size:0.85rem;"><strong style="color:#fff;">PKR 2,499</strong></p>
-</div>
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
-<div style="font-size:3rem;margin-bottom:16px;">🧥</div>
-<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Casual</p>
-<p style="font-size:1.1rem;font-weight:600;margin-bottom:8px;">Urban Kurta</p>
-<p style="color:#888;font-size:0.85rem;"><strong style="color:#fff;">PKR 1,799</strong></p>
-</div>
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
-<div style="font-size:3rem;margin-bottom:16px;">👗</div>
-<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Women's</p>
-<p style="font-size:1.1rem;font-weight:600;margin-bottom:8px;">Embroidered Suit</p>
-<p style="color:#888;font-size:0.85rem;"><strong style="color:#fff;">PKR 3,299</strong></p>
-</div>
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
-<div style="font-size:3rem;margin-bottom:16px;">🎽</div>
-<p style="font-size:0.62rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a84c;margin-bottom:8px;">Summer</p>
-<p style="font-size:1.1rem;font-weight:600;margin-bottom:8px;">Lawn Casual Set</p>
-<p style="color:#888;font-size:0.85rem;"><strong style="color:#fff;">PKR 1,499</strong></p>
-</div>
-</div>
-  </section>
-  <section id="why" style="background:#0d0d0d;">
+<section id="why" style="background:#0d0d0d;padding:80px 5%;">
 <p class="label">Why Choose Us</p>
 <h2>The MF <strong>Promise</strong></h2>
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:40px;">
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;">
-<div style="font-size:2rem;margin-bottom:16px;">🏆</div>
-<h3 style="font-size:1.1rem;margin-bottom:10px;">Premium Quality</h3>
-<p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;">Finest fabrics — lawn, linen, cotton blends for comfort and durability.</p>
+<div class="line"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;">
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
+<div style="font-size:2rem;margin-bottom:14px;">🏆</div>
+<h3 style="font-size:1rem;margin-bottom:10px;color:#c9a84c;">Premium Quality</h3>
+<p style="font-size:0.82rem;color:rgba(255,255,255,0.55);line-height:1.8;">Gull Ahmed, Zellbury, Dynasty — Pakistan ke top brands.</p>
 </div>
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;">
-<div style="font-size:2rem;margin-bottom:16px;">🚚</div>
-<h3 style="font-size:1.1rem;margin-bottom:10px;">Nationwide Delivery</h3>
-<p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;">Lahore, Karachi, Islamabad — every city in Pakistan.</p>
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
+<div style="font-size:2rem;margin-bottom:14px;">💰</div>
+<h3 style="font-size:1rem;margin-bottom:10px;color:#c9a84c;">Fixed Price PKR 4,000</h3>
+<p style="font-size:0.82rem;color:rgba(255,255,255,0.55);line-height:1.8;">Koi hidden charges nahi. Har suit sirf 4,000 rupay.</p>
 </div>
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;">
-<div style="font-size:2rem;margin-bottom:16px;">💰</div>
-<h3 style="font-size:1.1rem;margin-bottom:10px;">Best Prices</h3>
-<p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;">Premium fashion at honest prices. No inflated markups.</p>
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
+<div style="font-size:2rem;margin-bottom:14px;">🚚</div>
+<h3 style="font-size:1rem;margin-bottom:10px;color:#c9a84c;">Delivery PKR 300</h3>
+<p style="font-size:0.82rem;color:rgba(255,255,255,0.55);line-height:1.8;">All over Pakistan. Lahore, Karachi, Islamabad — har jagah.</p>
 </div>
-<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;">
-<div style="font-size:2rem;margin-bottom:16px;">🔄</div>
-<h3 style="font-size:1.1rem;margin-bottom:10px;">Easy Returns</h3>
-<p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;">Hassle-free returns within 7 days. No questions asked.</p>
+<div style="background:#111;border:1px solid rgba(201,168,76,0.25);padding:30px;text-align:center;">
+<div style="font-size:2rem;margin-bottom:14px;">⚡</div>
+<h3 style="font-size:1rem;margin-bottom:10px;color:#c9a84c;">Fast Response</h3>
+<p style="font-size:0.82rem;color:rgba(255,255,255,0.55);line-height:1.8;">WhatsApp pe message karo — foran jawab milega.</p>
 </div>
 </div>
 </section>
-<section id="contact" style="background:#0a0a0a;text-align:center;">
-<p class="label">Order Now</p>
-<h2>Get in <strong>Touch</strong></h2>
-<div class="line" style="margin:20px auto;"></div>
-<p style="font-size:0.9rem;color:rgba(255,255,255,0.55);line-height:1.8;max-width:440px;margin:0 auto 40px;">WhatsApp, Instagram ya Email pe order karo. Fast response guaranteed!</p>
+<section id="contact" style="background:#0a0a0a;padding:80px 5%;text-align:center;">
+<p class="label">Order Karo</p>
+<h2>Contact <strong>Us</strong></h2>
+<div class="line" style="margin:16px auto 30px;"></div>
+<p style="font-size:0.9rem;color:rgba(255,255,255,0.55);line-height:1.8;max-width:440px;margin:0 auto 40px;">Koi bhi suit pasand aaye — WhatsApp pe message karo. Name, address aur suit ka naam likho. Delivery 3-5 din mein!</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
-<a href="https://wa.me/923001234567" style="display:flex;align-items:center;gap:10px;border:1px solid rgba(201,168,76,0.25);padding:14px 24px;text-decoration:none;color:#fff;font-size:0.8rem;" target="_blank">📱 WhatsApp Order</a>
-<a href="https://instagram.com/mfcollection" style="display:flex;align-items:center;gap:10px;border:1px solid rgba(201,168,76,0.25);padding:14px 24px;text-decoration:none;color:#fff;font-size:0.8rem;" target="_blank">📸 Instagram</a>
-<a href="mailto:mfcollection@gmail.com" style="display:flex;align-items:center;gap:10px;border:1px solid rgba(201,168,76,0.25);padding:14px 24px;text-decoration:none;color:#fff;font-size:0.8rem;">✉️ Email Us</a>
+<a href="https://wa.me/923264532042" target="_blank" style="display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;padding:14px 28px;text-decoration:none;font-size:0.85rem;font-weight:700;">📱 WhatsApp: +92 326 4532042</a>
+<a href="https://instagram.com/mfcollection_751" target="_blank" style="display:flex;align-items:center;gap:10px;border:1px solid rgba(201,168,76,0.25);color:#fff;padding:14px 28px;text-decoration:none;font-size:0.85rem;">📸 @mfcollection_751</a>
+<a href="mailto:mfcollection.751@gmail.com" style="display:flex;align-items:center;gap:10px;border:1px solid rgba(201,168,76,0.25);color:#fff;padding:14px 28px;text-decoration:none;font-size:0.85rem;">✉️ mfcollection.751@gmail.com</a>
 </div>
 </section>
-<footer style="background:#070707;border-top:1px solid rgba(201,168,76,0.25);padding:30px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+<footer style="background:#070707;border-top:1px solid rgba(201,168,76,0.25);padding:28px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
 <div style="color:#c9a84c;font-size:1.2rem;font-weight:700;">MF Collection</div>
-<p style="font-size:0.75rem;color:#888;">© 2025 MF Collection. Pakistan.</p>
+<p style="font-size:0.75rem;color:#888;">© 2025 MF Collection. Pakistan. All rights reserved.</p>
 <div style="display:flex;gap:20px;">
 <a href="#collection" style="font-size:0.72rem;color:#888;text-decoration:none;">Shop</a>
-<a href="#about" style="font-size:0.72rem;color:#888;text-decoration:none;">About</a>
 <a href="#contact" style="font-size:0.72rem;color:#888;text-decoration:none;">Contact</a>
 </div>
 </footer>
 </body>
   </html>
-<whatsappnumber="+923264532042"
-  <Price="Rs.4000
